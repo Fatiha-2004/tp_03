@@ -1,0 +1,4 @@
+[href^="tel"]{
+  color: green;
+  font-weight: bold;
+}
