@@ -1,1 +1,10 @@
-
+h2 + p{
+  color: blue;
+  font-weight: bold;
+}
+ul{
+  color: blue ;
+}
+p +p {
+  font-size: 30px;
+}
