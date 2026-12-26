@@ -2,9 +2,12 @@ h2 + p{
   color: blue;
   font-weight: bold;
 }
-ul{
-  color: blue ;
+h3 +ul{
+  background-color: blue ;
 }
 p +p {
   font-size: 30px;
+}
+label +input{
+  border: 2px solid green
 }
