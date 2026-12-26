@@ -6,7 +6,21 @@
   color: violet;
   font-weight: bold;
 }
-[src$=".pdf"]{
+[href$=".pdf"]{
   color: red;
 }
-
+[href*="urgence"]{
+  color: yellow;
+}
+[title="Sur rendez-vous"]{
+  color: brown;
+}
+[data-etat*="critique"]{
+  color: pink;
+}
+[data-etat="ferme"]{
+  color: gray;
+}
+[lang|="ar"]{
+  direction: rtl;
+}
