@@ -2,3 +2,11 @@
   color: green;
   font-weight: bold;
 }
+[href^="mailto"]{
+  color: violet;
+  font-weight: bold;
+}
+[src$=".pdf"]{
+  color: red;
+}
+
