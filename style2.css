@@ -10,7 +10,8 @@
   color: red;
 }
 [href*="urgence"]{
-  color: yellow;
+  background-color: yellow;
+  color: black;
 }
 [title="Sur rendez-vous"]{
   color: brown;
